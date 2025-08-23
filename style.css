@@ -8,13 +8,16 @@
     border-left: 2px solid lavender;
     border-bottom: 2px solid lavender;
     border-right: 2px solid lavender;
+    max-width: 300px;
+    margin: 0 auto;
 }
 
 h1 {
     background-color: grey;
     color: whitesmoke;
     padding: 4px 16px;
-    border-top: 2px solid lavender;  
+    border-top: 2px solid lavender;
+    text-align: center;  
 }
 
 ul {
