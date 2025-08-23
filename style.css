@@ -1,15 +1,20 @@
 * {
     outline: 0px solid chocolate;
+    font-family: 'Courier New', Courier, monospace;
 }
 
 .mainframe {
     background-color: lightblue;
+    border-left: 2px solid lavender;
+    border-bottom: 2px solid lavender;
+    border-right: 2px solid lavender;
 }
 
 h1 {
     background-color: grey;
     color: whitesmoke;
     padding: 4px 16px;
+    border-top: 2px solid lavender;  
 }
 
 ul {
