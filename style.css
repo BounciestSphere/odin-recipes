@@ -1,0 +1,22 @@
+* {
+    outline: 0px solid chocolate;
+}
+
+.mainframe {
+    background-color: lightblue;
+}
+
+h1 {
+    background-color: grey;
+    color: whitesmoke;
+    padding: 4px 16px;
+}
+
+ul {
+    margin-top: -16px;
+    padding-bottom: 8px;
+}
+
+li {
+    padding: 4px;
+}
